@@ -1,5 +1,7 @@
 # mdsite
 
+English | [简体中文](README.zh-CN.md)
+
 [![CI](https://github.com/int2t05/mdsite/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/int2t05/mdsite/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/mdsite)](https://pypi.org/project/mdsite/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
